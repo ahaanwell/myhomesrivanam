@@ -1,0 +1,71 @@
+import BlogSection from "@/components/BlogsSection";
+import AmenitiesPage from "./AmenitiesPage";
+import { pageMetadata, pageSchema } from "@/lib/seo";
+
+const PAGE = {
+  path: "/amenities",
+  name: "Amenities",
+  title: "My Home Srivanam Amenities, Clubhouse & Open Spaces",
+  description:
+    "Explore My Home Srivanam Amenities, including the planned clubhouse, landscaped spaces, recreation areas, pedestrian-friendly planning and shared facilities.",
+  keywords: [
+    "My Home Srivanam amenities",
+    "My Home Srivanam clubhouse",
+    "My Home Srivanam swimming pool",
+    "My Home Srivanam facilities",
+    "My Home Srivanam lifestyle",
+  ],
+};
+
+// FAQ schema – keep in sync with the FAQ section in AmenitiesPage.jsx
+const FAQS = [
+  {
+    q: "How many amenities are planned at My Home Srivanam?",
+    a: "40+ indoor and outdoor amenities are planned across the 52-acre My Home Srivanam development on Konadasapura, Budigere Cross, on Whitefield–Hoskote Road, East Bengaluru.",
+  },
+  {
+    q: "How big is the clubhouse at My Home Srivanam?",
+    a: "The proposed clubhouse at My Home Srivanam is 50,000 sq. ft., designed as a shared indoor space for all residents.",
+  },
+  {
+    q: "What are the key amenities at My Home Srivanam?",
+    a: "Planned amenities include a gymnasium, swimming pool, yoga pavilion, kids' activity zone, mini theatre, indoor games room, jogging track, tennis court, amphitheatre and EV charging points, subject to the final approved amenity list.",
+  },
+  {
+    q: "Is My Home Srivanam pedestrian-friendly?",
+    a: "Yes. The proposed design restricts vehicle movement on the podium level to create a better pedestrian experience between towers, landscaped areas and shared amenities.",
+  },
+  {
+    q: "How should buyers evaluate amenity access?",
+    a: "Check the distance from the chosen tower, pedestrian links, vehicle separation and the final approved access plan.",
+  },
+  {
+    q: "Is the My Home Srivanam amenity list final?",
+    a: "No. My Home Srivanam is in the pre-launch phase, so buyers should verify the final amenity schedule, approved plans and RERA application status before booking.",
+  },
+];
+
+export const metadata = pageMetadata(PAGE);
+
+export default function Page() {
+  const schema = pageSchema(PAGE);
+  schema["@graph"].push({
+    "@type": "FAQPage",
+    mainEntity: FAQS.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
+  });
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      <AmenitiesPage />
+      <BlogSection/>
+    </>
+  );
+}
