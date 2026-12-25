@@ -79,7 +79,7 @@ export const metadata = {
   category: "Real Estate",
 
   verification: {
-    google: "QCTaDHNu-wt7hASTPORWFnFE03lf5lsEGIN8KoqZ6N4",
+    google: "saBNCW--t7ihtX_tLOPwmQwvPxTbqEN1vkoIgNjM-0M",
   },
 };
 
