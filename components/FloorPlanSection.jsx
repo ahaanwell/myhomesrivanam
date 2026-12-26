@@ -33,29 +33,29 @@ export default function FloorPlanSection() {
         <div className="space-y-6 text-gray-800 mt-6">
   <h2 className="text-2xl font-bold">My Home Srivanam Floor Plan Details</h2>
 
-  <table className="floor-plan-table block sm:table w-full border-collapse border border-gray-300 text-left">
-    <thead className="hidden sm:table-header-group">
+  <table className="responsive-table block table-fixed text-sm sm:table sm:table-auto sm:text-base w-full border-collapse border border-gray-300 text-left">
+    <thead>
       <tr>
-        <th className="border border-gray-300 px-4 py-2">Apartment Configuration</th>
-        <th className="border border-gray-300 px-4 py-2">Indicative Size</th>
-        <th className="border border-gray-300 px-4 py-2">Suitable For</th>
+        <th className="border border-gray-300 px-2 sm:px-4 py-2">Apartment Configuration</th>
+        <th className="border border-gray-300 px-2 sm:px-4 py-2">Indicative Size</th>
+        <th className="border border-gray-300 px-2 sm:px-4 py-2">Suitable For</th>
       </tr>
     </thead>
-    <tbody className="block sm:table-row-group">
-      <tr className="block sm:table-row mb-4 sm:mb-0 border border-gray-300 sm:border-0">
-        <td data-label="Apartment Configuration" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">2 BHK</td>
-        <td data-label="Indicative Size" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">1,240–1,300 sq. ft.</td>
-        <td data-label="Suitable For" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">Couples, small families and professionals</td>
+    <tbody>
+      <tr>
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">2 BHK</td>
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">1,240–1,300 sq. ft.</td>
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">Couples, small families and professionals</td>
       </tr>
-      <tr className="block sm:table-row mb-4 sm:mb-0 border border-gray-300 sm:border-0">
-        <td data-label="Apartment Configuration" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">3 BHK</td>
-        <td data-label="Indicative Size" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">1,600–2,000 sq. ft.</td>
-        <td data-label="Suitable For" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">Growing families and households needing extra space</td>
+      <tr>
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">3 BHK</td>
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">1,600–2,000 sq. ft.</td>
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">Growing families and households needing extra space</td>
       </tr>
-      <tr className="block sm:table-row mb-4 sm:mb-0 border border-gray-300 sm:border-0">
-        <td data-label="Apartment Configuration" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">4 BHK</td>
-        <td data-label="Indicative Size" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">2,300–2,600 sq. ft.</td>
-        <td data-label="Suitable For" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">Larger families and buyers seeking additional rooms</td>
+      <tr>
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">4 BHK</td>
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">2,300–2,600 sq. ft.</td>
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">Larger families and buyers seeking additional rooms</td>
       </tr>
     </tbody>
   </table>

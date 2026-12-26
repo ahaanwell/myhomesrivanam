@@ -144,7 +144,7 @@ export default function ProjectHighlights() {
   </p>
 
   <h2 className="text-2xl font-bold">Project at a Glance</h2>
-  <table className="responsive-table block sm:table w-full border-collapse border border-gray-300 text-left">
+  <table className="responsive-table  sm:table w-full border-collapse border border-gray-300 text-left">
     <tbody>
       <tr>
         <th className="border border-gray-300 px-4 py-2">Project type</th>

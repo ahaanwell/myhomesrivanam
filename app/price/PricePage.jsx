@@ -109,40 +109,40 @@ function PricePage() {
     The proposed apartment configurations provide a starting point for understanding the potential cost differences between unit types. The following table summarises the indicative sizes currently available. For room-wise layouts, see the <IntLink href="/floor-plan">My Home Srivanam floor plans</IntLink>.
   </p>
 
-  <table className="responsive-table block sm:table w-full border-collapse border border-gray-300 text-left">
+  <table className="responsive-table block table-fixed text-sm sm:table sm:table-auto sm:text-base w-full border-collapse border border-gray-300 text-left">
     <caption className="sr-only">My Home Srivanam apartment sizes and price considerations</caption>
     <thead>
       <tr>
-        <th scope="col" className="border border-gray-300 px-4 py-2">
+        <th scope="col" className="border border-gray-300 px-2 sm:px-4 py-2">
           Apartment Type
         </th>
-        <th scope="col" className="border border-gray-300 px-4 py-2">
+        <th scope="col" className="border border-gray-300 px-2 sm:px-4 py-2">
           Indicative Size
         </th>
-        <th scope="col" className="border border-gray-300 px-4 py-2">
+        <th scope="col" className="border border-gray-300 px-2 sm:px-4 py-2">
           Pricing Consideration
         </th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td className="border border-gray-300 px-4 py-2">2 BHK</td>
-        <td className="border border-gray-300 px-4 py-2">1,240–1,300 sq. ft.</td>
-        <td className="border border-gray-300 px-4 py-2">
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">2 BHK</td>
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">1,240–1,300 sq. ft.</td>
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">
           Compare total cost and usable space
         </td>
       </tr>
       <tr>
-        <td className="border border-gray-300 px-4 py-2">3 BHK</td>
-        <td className="border border-gray-300 px-4 py-2">1,600–2,000 sq. ft.</td>
-        <td className="border border-gray-300 px-4 py-2">
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">3 BHK</td>
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">1,600–2,000 sq. ft.</td>
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">
           Evaluate layout and additional room requirements
         </td>
       </tr>
       <tr>
-        <td className="border border-gray-300 px-4 py-2">4 BHK</td>
-        <td className="border border-gray-300 px-4 py-2">2,300–2,600 sq. ft.</td>
-        <td className="border border-gray-300 px-4 py-2">
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">4 BHK</td>
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">2,300–2,600 sq. ft.</td>
+        <td className="border border-gray-300 px-2 sm:px-4 py-2">
           Assess the higher overall budget and maintenance costs
         </td>
       </tr>

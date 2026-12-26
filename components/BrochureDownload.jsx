@@ -89,7 +89,7 @@ export default function BrochureDownload({
       )}
 
       <div
-        className={`fixed left-0 ${topPosition} -translate-y-1/2 z-50 flex flex-row items-stretch transition-transform duration-300 ease-in-out ${
+        className={`fixed left-0 ${topPosition} -translate-y-1/2 z-50 hidden sm:flex flex-row items-stretch transition-transform duration-300 ease-in-out ${
           isOpen ? "translate-x-0" : "-translate-x-[220px]"
         }`}
       >
